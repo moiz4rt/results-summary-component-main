@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    /* Colors */
+    --violet-blue: hsla(256, 72%, 46%, 1);
+    --persian-blue: hsla(241, 72%, 46%, 0);
+    --slate-blue: hsl(252, 100%, 67%);
+    --royal-blue: hsl(241, 81%, 54%);
+
+    /* Opacity */
+    --txt-opacity: .2;
+}
+
+body {
+    font-family: 'Hanken Grotesk', sans-serif;
+}
+
+.result {
+    background: linear-gradient(180deg, #7856ff 0%, #2d2ae8 100%);
+    text-align: center;
+    padding: 35px;
+    color: white;
+    border-radius: 0 0 30px 30px;
+}
+
+.result > * + * {
+    margin-top: 12px;
+}
+
+h1 {
+    font-size: 1rem;
+}
+
+.result .score {
+    border-radius: 50%;
+   background: rgb(77, 32, 201);
+  background: linear-gradient(
+    180deg,
+    rgba(69, 29, 179, 0.8214285714285714) 34%,
+    rgba(35, 32, 201, 0) 100%
+  );
+    width: 40%;
+    aspect-ratio: 1 / 1;
+    margin: auto;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.result .scored {
+    font-size: 3.5rem;
+}
+
+.result .out-of {
+    color: hsla(0, 0%, 100%, var(--txt-opacity));
+}
+
+.result > p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.6);
+}
